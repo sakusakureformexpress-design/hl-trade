@@ -1,0 +1,23 @@
+// 成行の前の関門（板の鮮度・約定の値段のずれ・板の厚み）の検証。ブラウザは使わない
+const fs=require('fs'), vm=require('vm');
+const src=(h => h.match(/<script>\n([\s\S]*?)<\/script>/)[1])(fs.readFileSync(process.env.HL_HTML || require('path').join(__dirname, '..', 'index.html'), 'utf8'));
+const a=src.indexOf('const GATE ='), b=src.indexOf('// ===== アプリの手数料');
+const ctx={_: (s,...x)=>s.replace(/\{(\d)\}/g,(m,i)=>x[i]), fmtPx:(k,x)=>(+x).toFixed(2)};
+vm.createContext(ctx); vm.runInContext(src.slice(a,b)+';this.bookFill=bookFill;this.marketGate=marketGate;this.GATE=GATE;',ctx);
+const {bookFill, marketGate}=ctx; let fail=0; const ok=(c,m,d)=>{console.log((c?'  ✓ ':'  ✗ ')+m+(c?'':' → '+d)); if(!c)fail++;};
+const lv=(start,step,n,sz)=>Array.from({length:n},(_,i)=>({px:String(start+step*i),sz:String(sz)}));
+const book={coin:'BTC',levels:[lv(99.9,-0.1,20,1),lv(100.1,0.1,20,1)]};
+const now=Date.now();
+ok(Math.abs(bookFill(book,1,2).avg-100.15)<1e-9,'買い2枚は上の2段の平均',JSON.stringify(bookFill(book,1,2)));
+ok(Math.abs(bookFill(book,-1,1).avg-99.9)<1e-9,'売り1枚は一番上の買い板');
+ok(bookFill(book,1,25).short===true,'板に見えている量より大きいと short');
+ok(marketGate('BTC',1,1,book,now,100,{})===null,'小さい成行は通る');
+ok(/秒前/.test(marketGate('BTC',1,1,book,now-11000,100)),'11秒前の板は止める');
+ok(/取れていない/.test(marketGate('BTC',1,1,null,now,100)),'板がないと止める');
+ok(/取れていない/.test(marketGate('ETH',1,1,book,now,100)),'別の銘柄の板だと止める');
+ok(/いまの値段が取れて/.test(marketGate('BTC',1,1,book,now,0)),'値段がないと止める');
+ok(/見えている板より/.test(marketGate('BTC',1,25,book,now,100)),'板より大きいと止める');
+const i={}; const r=marketGate('BTC',1,20,book,now,100,i);
+ok(/ずれる見込み/.test(r)&&i.impact>0.01,'平均で1%超ずれる成行は止める',r+' '+i.impact);
+ok(marketGate('BTC',-1,5,book,now,100,{})===null,'売りの小さい成行は通る');
+console.log(fail?'問題あり':'全部通りました'); process.exit(fail?1:0);

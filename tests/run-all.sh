@@ -26,5 +26,6 @@ run xss node xss.js
 run layout node layout.js
 run network node network.js
 run small node small.js
+run gates node gates.js
 run preview node preview.js
 printf '%s\n' "${res[@]}"

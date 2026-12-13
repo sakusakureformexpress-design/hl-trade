@@ -779,6 +779,17 @@ ko: {
   "確認画面を開いてから1分以上たったので、値段が変わっているかもしれません。もう一度やり直してください。": "확인 화면을 연 지 1분이 넘어서 가격이 변했을 수 있습니다. 처음부터 다시 해 주세요.",
   "口座の情報を読めていない（または古い）ので、送りませんでした。通信を確かめて、もう一度やり直してください。": "계좌 정보를 읽지 못했거나 오래되어 전송하지 않았습니다. 통신을 확인하고 다시 시도해 주세요.",
   "最新の値段を取れなかったので、送りませんでした。通信を確かめて、もう一度やり直してください。": "최신 가격을 가져오지 못해 전송하지 않았습니다. 통신을 확인하고 다시 시도해 주세요.",
+  "板のデータが取れていないので、成行は出せません。少し待つか、指値にしてください。": "호가 데이터를 가져오지 못해 시장가 주문을 낼 수 없습니다. 잠시 기다리거나 지정가로 해 주세요.",
+  "板のデータが{0}秒前のもので古いので、成行は出せません。少し待つか、指値にしてください。": "호가 데이터가 {0}초 전 것이라 오래되어 시장가 주문을 낼 수 없습니다. 잠시 기다리거나 지정가로 해 주세요.",
+  "いまの値段が取れていないので、成行は出せません。": "현재 가격을 가져오지 못해 시장가 주문을 낼 수 없습니다.",
+  "見えている板より大きい注文なので、約定する値段が分かりません。注文を小さく分けるか、指値にしてください。": "보이는 호가보다 큰 주문이라 체결 가격을 알 수 없습니다. 주문을 나누거나 지정가로 해 주세요.",
+  "この大きさの成行だと、平均の約定値段がいまの値段（${0}）から{1}ずれる見込みです（上限{2}）。注文を小さくするか、指値にしてください。": "이 크기의 시장가 주문은 평균 체결가가 현재 가격(${0})에서 {1} 벗어날 것으로 예상됩니다(상한 {2}). 주문을 줄이거나 지정가로 해 주세요.",
+  "${0}（いまの値段から {1}）": "${0} (현재 가격에서 {1})",
+  "送る直前に、板を取り直して確かめます": "전송 직전에 호가를 다시 받아 확인합니다",
+  "約定の値段の目安": "예상 체결가",
+  "{0} 止めた注文: {1}（{2}）": "{0} 막은 주문: {1} ({2})",
+  "確認画面を開いてから値段が{0}動きました（上限{1}）。不利な値段で約定しないよう、送りませんでした。もう一度やり直してください。": "확인 화면을 연 뒤 가격이 {0} 움직였습니다(상한 {1}). 불리한 가격에 체결되지 않도록 전송하지 않았습니다. 다시 시도해 주세요.",
+  "関門の確認が最後まで走らなかったので、送りませんでした。もう一度やり直してください。": "사전 점검이 끝까지 실행되지 않아 전송하지 않았습니다. 다시 시도해 주세요.",
   "口座が変わったので、送りませんでした。もう一度やり直してください。": "계좌가 바뀌어 전송하지 않았습니다. 다시 시도해 주세요.",
   "確認画面を開いたあとで、ポジションか注文が変わりました（約定・決済・別の端末での操作など）。内容が合わなくなるので、送りませんでした。もう一度やり直してください。": "확인 화면을 연 뒤에 포지션이나 주문이 바뀌었습니다(체결·청산·다른 기기에서의 조작 등). 내용이 맞지 않게 되어 전송하지 않았습니다. 다시 시도해 주세요.",
   "送っています…": "전송 중…",
@@ -1596,6 +1607,17 @@ en: {
   "確認画面を開いてから1分以上たったので、値段が変わっているかもしれません。もう一度やり直してください。": "The confirmation screen has been open for over a minute, so the price may have moved. Please start again.",
   "口座の情報を読めていない（または古い）ので、送りませんでした。通信を確かめて、もう一度やり直してください。": "Account data could not be read (or is outdated), so nothing was sent. Check your connection and try again.",
   "最新の値段を取れなかったので、送りませんでした。通信を確かめて、もう一度やり直してください。": "Could not get the latest price, so nothing was sent. Check your connection and try again.",
+  "板のデータが取れていないので、成行は出せません。少し待つか、指値にしてください。": "Order book data isn't available, so a market order can't be placed. Wait a moment or use a limit order.",
+  "板のデータが{0}秒前のもので古いので、成行は出せません。少し待つか、指値にしてください。": "The order book data is {0}s old, so a market order can't be placed. Wait a moment or use a limit order.",
+  "いまの値段が取れていないので、成行は出せません。": "The current price isn't available, so a market order can't be placed.",
+  "見えている板より大きい注文なので、約定する値段が分かりません。注文を小さく分けるか、指値にしてください。": "The order is larger than the visible order book, so the fill price can't be estimated. Split the order or use a limit order.",
+  "この大きさの成行だと、平均の約定値段がいまの値段（${0}）から{1}ずれる見込みです（上限{2}）。注文を小さくするか、指値にしてください。": "At this size, the average fill would be about {1} away from the current price (${0}); the limit is {2}. Make the order smaller or use a limit order.",
+  "${0}（いまの値段から {1}）": "${0} ({1} from the current price)",
+  "送る直前に、板を取り直して確かめます": "Checked against a fresh order book just before sending",
+  "約定の値段の目安": "Estimated fill price",
+  "{0} 止めた注文: {1}（{2}）": "{0} Blocked order: {1} ({2})",
+  "確認画面を開いてから値段が{0}動きました（上限{1}）。不利な値段で約定しないよう、送りませんでした。もう一度やり直してください。": "The price moved {0} since the confirmation opened (limit {1}). Nothing was sent, to avoid a worse fill. Please try again.",
+  "関門の確認が最後まで走らなかったので、送りませんでした。もう一度やり直してください。": "The pre-send checks didn't finish, so nothing was sent. Please try again.",
   "口座が変わったので、送りませんでした。もう一度やり直してください。": "The account changed, so nothing was sent. Please try again.",
   "確認画面を開いたあとで、ポジションか注文が変わりました（約定・決済・別の端末での操作など）。内容が合わなくなるので、送りませんでした。もう一度やり直してください。": "The position or orders changed after you opened this confirmation (a fill, a close, an action on another device, etc.). The details no longer match, so nothing was sent. Please try again.",
   "送っています…": "Sending…",
@@ -2524,7 +2546,7 @@ function connect(){
     let m; try { m = JSON.parse(ev.data); } catch { return; }
     if (m.channel === 'allMids'){ const d = m.data.mids; for (const k in M) if (d[k] != null) S.mids[k] = +d[k]; S.midsAt = Date.now(); checkAlerts(); schedule(); }
     else if (m.channel === 'candle') onCandle(m.data);
-    else if (m.channel === 'l2Book'){ if (m.data.coin === curKey()){ S.book = m.data; schedule(); } }
+    else if (m.channel === 'l2Book'){ if (m.data.coin === curKey()){ S.book = m.data; S.bookAt = Date.now(); schedule(); } }
     else if (m.channel === 'userFills') onFills(m.data);
   };
 }
@@ -2969,7 +2991,7 @@ function selectCoin(k){
   if (!k) return;
   S.sel[S.mkt] = k; store.set('sel', S.sel); loadAad(k);
   if (bookSub) unsubscribe(bookSub); bookSub = {type:'l2Book', coin:k}; subscribe(bookSub);
-  S.book = null; $('px').value = ''; $('tp').value = ''; $('sl').value = ''; hideMenu();
+  S.book = null; S.bookAt = 0; $('px').value = ''; $('tp').value = ''; $('sl').value = ''; hideMenu();
   if (S.unit !== 'usd'){ S.unit = 'usd'; $('sz').value = store.get('szUsd', 100); }   // 前の銘柄の「枚数」を別の銘柄の金額として読まない
   S.margin = 'cross';   // 分離かどうかは、その銘柄のポジション・仕様から syncLev が決める
   if (S.otype !== 'market') $('px').value = roundPx(k, priceOf(k)) || '';
@@ -3706,6 +3728,12 @@ $('submit').onclick = () => {
   // 止めるべき注文は、確認画面に赤い理由を出して「注文する」を出さない
   const mark = priceOf(k), av = avail(), need = isPerp() ? c.margin : c.ntl, bads = [];
   if (aloBad) bads.push(aloBad);
+  const gi = {}; let gateRow = null;
+  if (S.otype === 'market'){
+    const fresh = S.book && S.book.coin === k && Date.now() - (S.bookAt || 0) <= GATE.bookAge;
+    if (fresh){ const why = marketGate(k, S.side, c.sz, S.book, S.bookAt, mark, gi); if (why) bads.push(why); }
+    gateRow = gi.avg ? _('${0}（いまの値段から {1}）', fmtPx(k, gi.avg), gatePct(gi.impact)) : _('送る直前に、板を取り直して確かめます');
+  }
   if (c.ntl > 0 && c.ntl < 10) bads.push(_('注文の金額が小さすぎます（取引所の最小は約 $10。いまは {0}）。注文額を増やしてください。', money(c.ntl, 2)));
   if (S.live && hasUser() && (!S.acct || Date.now() - (S.acctAt || 0) > 30000)) bads.push(_('口座の情報を読めていない（または古い）ので、本番の注文は出せません。通信を確かめてください。'));
   if (S.otype === 'stop' && mark > 0 && (c.px - mark) * S.side <= 0)
@@ -3724,6 +3752,7 @@ $('submit').onclick = () => {
   const rows = [[_('種類'), alo ? _('指値・メイカー専用（板で待つ。手数料が安い）') : {market:_('成行（すぐ約定）'), limit:_('指値（その値段で待つ）'), stop:_('逆指値（届いたら成行）')}[S.otype]],
     [_('価格'), S.otype === 'market' ? _('いまの値段 ${0} 付近', fmtPx(k, c.px)) : '$' + fmtPx(k, roundPx(k, c.px))],
     [_('数量'), `${c.sz} ${label(k)}`], ...flipRows(c), [_('金額'), money(c.ntl)]];
+  if (gateRow) rows.push([_('約定の値段の目安'), gateRow]);
   if (isPerp()) rows.push([_('レバレッジ'), _('{0}倍（{1}）', c.lev, S.margin === 'cross' ? _('クロス') : _('分離'))], [_('必要な証拠金'), money(c.margin)], [_('清算価格の目安'), '$' + fmtPx(k, c.liq)]);
   if (t.tp) rows.push([_('利確'), '$' + fmtPx(k, t.tp)]); if (t.sl) rows.push([_('損切り'), '$' + fmtPx(k, t.sl)]);
   if (avWarn) rows.push([_('注意'), avWarn]);
@@ -3733,8 +3762,19 @@ $('submit').onclick = () => {
     rows.push([_('アプリの手数料'), applies ? _('{0}%（約 {1}）', BUILD.rate(BUILDER.fee), money(c.ntl * BUILDER.fee / 100000, 3)) + (BUILD.ok() ? '' : ` <b class="bad">${_('承認がまだです')}</b>`) : _('なし（現物の買いは対象外）')]);
   }
   // 確認画面を開いた時点の中身を固定して持っておく（本番ではこの中身だけを送る）
-  S.pendingOrder = {coin:k, side:S.side, type:S.otype, alo, px: S.otype === 'market' ? null : roundPx(k, c.px), sz:c.sz, lev:c.lev, margin:S.margin, tp:t.tp, sl:t.sl, at:Date.now()};
+  S.pendingOrder = {coin:k, side:S.side, type:S.otype, alo, px: S.otype === 'market' ? null : roundPx(k, c.px), sz:c.sz, lev:c.lev, margin:S.margin, tp:t.tp, sl:t.sl, at:Date.now(), mid:mark};
   const po = S.pendingOrder;
+  if (bads.length) log(_('{0} 止めた注文: {1}（{2}）', new Date().toLocaleTimeString(LOCALE()), _('{0} を{1}', label(k), sideJa), bads.join(' / ').replace(/<[^>]*>/g, '')));
+  // 送る直前の関門（成行だけ）：板を取り直し、値段が確認画面から不利に動いていないかも見る
+  const gate = po.type !== 'market' ? null : async () => {
+    let book; try { book = await info({type:'l2Book', coin:po.coin}); } catch { return _('板のデータが取れていないので、成行は出せません。少し待つか、指値にしてください。'); }
+    const now = priceOf(po.coin);
+    const why = marketGate(po.coin, po.side, po.sz, book, Date.now(), now);
+    if (why) return why;
+    const moved = po.mid > 0 ? (now / po.mid - 1) * po.side : NaN;
+    if (!(moved <= GATE.chase)) return _('確認画面を開いてから値段が{0}動きました（上限{1}）。不利な値段で約定しないよう、送りませんでした。もう一度やり直してください。', isFinite(moved) ? gatePct(moved) : '—', gatePct(GATE.chase));
+    return null;
+  };
   confirmChange(_('{0} を{1}', label(k), sideJa), rows, bads.length ? bads.join('<br><br>') : null, _('注文する'), () => {
     const k = po.coin, buy = po.side > 0, steps = [];
     if (M[k]?.kind === 'perp' && !posOf(k)) steps.push({label:_('倍率を{0}倍・{1}にする', po.lev, po.margin === 'cross' ? _('クロス') : _('分離')), action:HLX.lev(k, po.lev, po.margin === 'cross')});
@@ -3744,7 +3784,7 @@ $('submit').onclick = () => {
     if (po.sl) list.push(HLX.trig(k, !buy, po.sl, po.sz, true, 'sl'));
     steps.push({label: list.length > 1 ? _('注文（利確・損切り付き）') : _('注文'), action:HLX.orders(list, list.length > 1 ? 'normalTpsl' : 'na')});
     return steps;
-  });
+  }, gate);
 };
 
 // ===== いま選んでいる銘柄のポジション（注文パネルの一番上）=====
@@ -3780,11 +3820,11 @@ function instantHit(o, p){
 }
 
 // ===== 確認の窓（見本モードでは表示するだけ）=====
-let modalRun = null, modalAt = 0, modalUser = '', modalSnap = '';
+let modalRun = null, modalAt = 0, modalUser = '', modalSnap = '', modalGate = null;
 const snapNow = () => JSON.stringify([(S.acct?.assetPositions || []).map(p => [p.position.coin, p.position.szi]).sort(), (S.orders || []).map(o => String(o.oid)).sort()]);   // 全ポジションの数量と、待ち注文の番号
 // run は「本番で送る中身」を作る関数。押した瞬間の値段・数量で作り直し、手順の配列（{label, action}）を返す
-function confirmChange(title, rows, danger, okLabel, run){
-  modalUser = lc(S.user); modalSnap = snapNow();
+function confirmChange(title, rows, danger, okLabel, run, gate){
+  modalUser = lc(S.user); modalSnap = snapNow(); modalGate = gate || null;
   if (S.live && hasUser()) rows = rows.concat([[_('注文する口座'), esc(shortAddr(S.user))]]);
   preview(title, rows, danger ? `<div class="danger">${danger}</div>` : '', {ok: danger ? null : (okLabel || _('この内容で変更する'))});
   modalRun = danger ? null : (run || null); modalAt = Date.now();
@@ -3799,6 +3839,8 @@ $('mOk').onclick = async () => {
   if (!S.acct || Date.now() - (S.acctAt || 0) > 30000){ preview(_('{0}：送りませんでした', t), [[_('理由'), _('口座の情報を読めていない（または古い）ので、送りませんでした。通信を確かめて、もう一度やり直してください。')]], '', {info:true}); return; }
   try { await refreshMids(); } catch { preview(_('{0}：送りませんでした', t), [[_('理由'), _('最新の値段を取れなかったので、送りませんでした。通信を確かめて、もう一度やり直してください。')]], '', {info:true}); return; }
   if (lc(S.user) !== modalUser || !modalUser){ preview(_('{0}：送りませんでした', t), [[_('理由'), _('口座が変わったので、送りませんでした。もう一度やり直してください。')]], '', {info:true}); return; }
+  if (modalGate){ const g = modalGate; let why; try { why = await g(); } catch { why = _('関門の確認が最後まで走らなかったので、送りませんでした。もう一度やり直してください。'); }
+    if (why){ log(_('{0} 止めた注文: {1}（{2}）', new Date().toLocaleTimeString(LOCALE()), t, why)); preview(_('{0}：送りませんでした', t), [[_('理由'), esc(why)]], '', {info:true}); return; } }
   if (snapNow() !== modalSnap){ preview(_('{0}：送りませんでした', t), [[_('理由'), _('確認画面を開いたあとで、ポジションか注文が変わりました（約定・決済・別の端末での操作など）。内容が合わなくなるので、送りませんでした。もう一度やり直してください。')]], '', {info:true}); return; }
   let steps; try { steps = run(); } catch (e){ preview(_('{0}：送りませんでした', t), [[_('理由'), esc(e.message)]], '', {info:true}); return; }
   $('mOk').disabled = $('mClose').disabled = true; $('mOk').textContent = _('送っています…'); sending = true;
@@ -4007,6 +4049,33 @@ function posAction(act, k){
 }
 // ===== 本番の注文の中身を作る（取引所の決まった形・決まった順番） =====
 const SLIP = 0.02;   // 成行は「いまの値段から2%まで」の範囲で、すぐ約定する分だけ約定させる（残りは取り消し）
+// ===== 成行の前の関門（1つでもダメなら送らない。データが取れない・古いときも送らない）=====
+//   bookAge: 板のデータはこの時間（ミリ秒）より新しいこと
+//   impact : 板から見積もった平均の約定値段が、いまの値段からこれ以上ずれないこと
+//   chase  : 確認画面を開いてから送るまでに、不利な向きにこれ以上動いていないこと
+const GATE = {bookAge: 10000, impact: 0.01, chase: 0.01};
+// 板（l2Book）を上から食べていったときの平均の約定値段。板に見えている量で足りなければ {short:true}
+function bookFill(book, side, sz){
+  const lv = book && book.levels && book.levels[side > 0 ? 1 : 0];
+  if (!lv || !lv.length || !(sz > 0)) return null;
+  let left = sz, cost = 0;
+  for (const l of lv){ const p = +l.px, q = +l.sz; if (!(p > 0) || !(q > 0)) continue; const t = Math.min(left, q); cost += t * p; left -= t; if (left <= sz * 1e-9) return {avg: cost / sz}; }
+  return {short: true};
+}
+const gatePct = x => (x * 100).toFixed(2) + '%';
+// 成行を出してよいか。ダメなら理由の文、よければ null。見積もりは info に入れて返す
+function marketGate(k, side, sz, book, bookAt, mid, info){
+  if (!book || book.coin !== k || !(bookAt > 0)) return _('板のデータが取れていないので、成行は出せません。少し待つか、指値にしてください。');
+  const age = Date.now() - bookAt;
+  if (age > GATE.bookAge) return _('板のデータが{0}秒前のもので古いので、成行は出せません。少し待つか、指値にしてください。', Math.round(age / 1000));
+  if (!(mid > 0)) return _('いまの値段が取れていないので、成行は出せません。');
+  const f = bookFill(book, side, sz);
+  if (!f || f.short) return _('見えている板より大きい注文なので、約定する値段が分かりません。注文を小さく分けるか、指値にしてください。');
+  const imp = (f.avg / mid - 1) * side;
+  if (info){ info.avg = f.avg; info.impact = imp; }
+  if (imp > GATE.impact) return _('この大きさの成行だと、平均の約定値段がいまの値段（${0}）から{1}ずれる見込みです（上限{2}）。注文を小さくするか、指値にしてください。', fmtPx(k, mid), gatePct(imp), gatePct(GATE.impact));
+  return null;
+}
 // ===== アプリの手数料（Hyperliquid の「ビルダーコード」）=====
 // addr を空のままにすると手数料なし（いままでどおり）。入れると、約定額の fee 分が addr の口座に入ります。
 //   fee は「1/10 bp」単位：10 = 0.01%、30 = 0.03%、100 = 0.1%（取引所が許す上限。現物は1%まで）

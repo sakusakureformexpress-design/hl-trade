@@ -22,6 +22,7 @@ pip install hyperliquid-python-sdk eth-account   # 署名の照合に使う公�
 | `parity.js` + `parity.py` | 署名を 250 通りランダムに作り、公式 Python SDK と数値まで一致するか |
 | `wallet.js` + `parity_agent.py` | ウォレットをつなぐ → 署名 → 注文用の鍵を自動で作って登録 → その鍵で注文。署名は別の実装で検証し、署名データは公式 SDK と同じか照合。署名の取り消し・ウォレットなし・口座アドレスの取り込みも |
 | `mobile_pos.js` | スマホ・タブレット・パソコンの幅で、ポジションの表に銘柄名が見える（操作ボタンの列が隠さない） |
+| `gates.js` | 成行の前の関門：板が10秒より古い・取れない・別の銘柄なら止める、板より大きい注文は止める、平均の約定値段が1%を超えてずれるなら止める（ブラウザ不要） |
 | `preview.js` | `tools/make-preview.py` で作った 1 枚のデモ版が動く |
 
 `HL_HTML=/path/to/index.html` で、別のファイルを試せます。
